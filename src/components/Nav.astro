@@ -15,9 +15,7 @@ const socialLinks = [
 ];
 ---
 
-<header
-  class="fixed top-0 left-0 w-full py-fluid-sm px-fluid-md flex justify-between items-center text-light z-9999"
->
+<header class="fixed top-0 left-0 w-full py-fluid-sm px-fluid-md flex justify-between items-center text-light z-9999">
   <div class="z-99999">
     <a
       href="/"
@@ -31,18 +29,17 @@ const socialLinks = [
   <!-- Desktop Navigation -->
   <nav class="hidden md:block">
     <ul class="flex flex-row md:items-center space-x-8 font-medium">
-      {
-        menuLinks.map((link) => (
-          <li class={link.mobileOnly ? "md:hidden" : ""}>
-            <a
-              href={link.path}
-              class="text-dark hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100"
-            >
-              {link.label}
-            </a>
-          </li>
-        ))
-      }
+      {menuLinks.map((link) => (
+        <li class={link.mobileOnly ? "md:hidden" : ""}>
+          <div class="group text-dark hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100">
+            <span class="text-dark group-hover:text-brand mr-0.5 transition-colors duration-300">
+              &#8627;
+            </span>
+            <a href={link.path}>{link.label}</a>
+          </div>
+        </li>
+      ))}
+
       <div>
         <LinkButton text="Start A Project" url="/contact" />
       </div>
@@ -56,7 +53,9 @@ const socialLinks = [
     aria-expanded="false"
     aria-label="Toggle Menu"
   >
-    <span data-menu-open class="absolute right-0 font-medium text-dark">Menu</span>
+    <span data-menu-open class="absolute right-0 font-medium text-dark">
+      Menu
+    </span>
     <span
       data-menu-close
       class="absolute right-0 font-semibold opacity-0 translate-y-full text-light"
@@ -72,34 +71,30 @@ const socialLinks = [
   class="fixed inset-0 z-90 bg-neutral-950 text-light flex flex-col justify-between p-fluid-md pointer-events-none opacity-0 md:hidden will-change-[clip-path,opacity]"
 >
   <div class="flex flex-col space-y-4 my-auto pt-16">
-    {
-      menuLinks.map((link) => (
-        <a
-          href={link.path}
-          data-menu-link
-          class="text-light font-bold text-5xl sm:text-6xl w-fit hover:text-brand transition-colors block"
-        >
-          {link.label}
-        </a>
-      ))
-    }
+    {menuLinks.map((link) => (
+      <a
+        href={link.path}
+        data-menu-link
+        class="text-light font-bold text-5xl sm:text-6xl w-fit hover:text-brand transition-colors block"
+      >
+        {link.label}
+      </a>
+    ))}
   </div>
 
   <div class="flex flex-col text-sm u text-light space-y-4">
     <div class="flex flex-col space-y-1">
-      {
-        socialLinks.map((social) => (
-          <a
-            href={social.path}
-            target="_blank"
-            rel="noreferrer"
-            data-social-link
-            class="text-sm  text-neutral hover:text-light transition-colors block w-fit font-medium"
-          >
-            {social.label}
-          </a>
-        ))
-      }
+      {socialLinks.map((social) => (
+        <a
+          href={social.path}
+          target="_blank"
+          rel="noreferrer"
+          data-social-link
+          class="text-sm text-neutral hover:text-light transition-colors block w-fit font-medium"
+        >
+          {social.label}
+        </a>
+      ))}
     </div>
 
     <div class="flex flex-col text-sm">
@@ -199,7 +194,9 @@ const socialLinks = [
       });
 
       // Initial state: hide all lines below their masks
-      gsap.set([...allLines, ...socialLines, ...contactLines], { yPercent: 200 });
+      gsap.set([...allLines, ...socialLines, ...contactLines], {
+        yPercent: 200
+      });
 
       // 5. Master Open Timeline
       const openTl = gsap.timeline({
@@ -268,7 +265,9 @@ const socialLinks = [
           onComplete: () => {
             isAnimating = false;
             // Reset text line positions for next open
-            gsap.set([...allLines, ...socialLines, ...contactLines], { yPercent: 200 });
+            gsap.set([...allLines, ...socialLines, ...contactLines], {
+              yPercent: 200
+            });
             if (pendingUrl) {
               navigate(pendingUrl);
               pendingUrl = null;
@@ -349,10 +348,3 @@ const socialLinks = [
   document.addEventListener("DOMContentLoaded", initMenu);
   document.addEventListener("astro:page-load", initMenu);
 </script>
-
-
-
-
-
-
-
