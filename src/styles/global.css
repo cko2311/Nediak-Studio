@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand: oklch(0.660199 0.229356 35.4025);
+  --color-brand: oklch(0.6748 0.2182 38.56);
   --color-brand-accent-green: oklch(0.72 0.18 145);
   --color-brand-accent-blue: oklch(0.72 0.18 250);
   --color-brand-accent-rose: oklch(0.72 0.18 355);
