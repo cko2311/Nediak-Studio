@@ -19,8 +19,9 @@ const socialLinks = [
   <div class="z-99999">
     <a
       href="/"
+      aria-label="Nediak Studio — Home"
       data-menu-logo
-      class="logo font-neueMed text-xl tracking-tighter text-dark"
+      class="logo text-xl tracking-tighter text-dark"
     >
       <LogoAni class="w-36" />
     </a>
@@ -28,22 +29,22 @@ const socialLinks = [
 
   <!-- Desktop Navigation -->
   <nav class="hidden md:block">
-    <ul class="flex flex-row md:items-center space-x-8 font-medium">
+    <div class="flex flex-row md:items-center space-x-8 font-medium">
       {menuLinks.map((link) => (
-        <li class={link.mobileOnly ? "md:hidden" : ""}>
+        <div class={link.mobileOnly ? "md:hidden" : ""}>
           <div class="group text-dark hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100">
             <span class="text-dark group-hover:text-brand mr-0.5 transition-colors duration-300">
               &#8627;
             </span>
             <a href={link.path}>{link.label}</a>
           </div>
-        </li>
+        </div>
       ))}
 
       <div>
         <LinkButton text="Start A Project" url="/contact" />
       </div>
-    </ul>
+    </div>
   </nav>
 
   <!-- Mobile Menu Toggle Button -->
