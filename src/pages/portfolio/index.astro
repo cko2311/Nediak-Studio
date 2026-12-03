@@ -5,11 +5,13 @@ import HeroCopyAnimate from "@/components/HeroCopyAnimate.astro";
 import ScrollHtagAnimate from "@/components/ScrollHtagAnimate.astro";
 import CopyTextAnimate from "@/components/CopyTextAnimate.astro";
 import { Image } from "astro:assets";
+import FeaturedCard from "@/components/FeaturedCard.astro";
 import PortfolioCard from "@/components/PortfolioCard.astro";
-import emy from "@/assets/images/portfolio/emy/nediak-studio-portfolio-east-meets-young.webp";
-import aoa from "@/assets/images/portfolio/aoa/nediak-studio-portfolio-art-of-anatomy-fit.webp";
-import bvdc from "@/assets/images/portfolio/bvdc/nediak-studio-portfolio-blue-violet-design-co.webp";
-import pb from "@/assets/images/portfolio/prr/nediak-studio-portfolio-the-plaza-on-brickell-miami.webp";
+import hst from "@/assets/images/portfolio/hst/nediak-studio-portfolio-hunter-sex-therapy.png";
+import emy from "@/assets/images/portfolio/emy/nediak-studio-portfolio-east-meets-young.png";
+import esh from "@/assets/images/portfolio/esh/nediak-studio-portfolio-esports-healthcare.png";
+import bhf from "@/assets/images/portfolio/bhf/nediak-studio-portfolio-brooke-hampton-fitness.png";
+import prr from "@/assets/images/portfolio/prr/nediak-studio-portfolio-pine-river-realty.png";
 const pageCanonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
 const seoProps = {
   title: "Portfolio | Nediak Studio",
@@ -25,21 +27,19 @@ const seoProps = {
       <div>
         <H1Animate class="text-fluid-7xl max-w-[12ch] uppercase">
           Our Portfolio <span class="text-dark/60">View Now</span>
-          <span slot="sr" class="sr-only"> Our Portfolio View Now </span>
+          <span slot="sr" class="sr-only">
+            Our Portfolio View Now
+          </span>
         </H1Animate>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-12">
-        <div
-          class="col-span-full md:col-start-7 md:col-end-13 lg:col-start-8 overflow-clip"
-        >
-          <HeroCopyAnimate
-            class="w-full md:w-[25ch] text-fluid-2xl p-large font-neueMed"
-          >
+        <div class="col-span-full md:col-start-7 md:col-end-13 lg:col-start-8 overflow-clip">
+          <HeroCopyAnimate class="w-full md:w-[25ch] text-fluid-2xl p-large font-neueMed">
             Check out all the latest projects from Nediak Studio
-            <span slot="sr" class="sr-only"
-              >Check out all the latest projects from Nediak Studio</span
-            >
+            <span slot="sr" class="sr-only">
+              Check out all the latest projects from Nediak Studio
+            </span>
           </HeroCopyAnimate>
         </div>
       </div>
@@ -47,14 +47,40 @@ const seoProps = {
   </section>
   <section class="pb-fluid-3xl md:pb-fluid-4xl">
     <div class="px-fluid-md md:px-fluid-xl space-y-16 md:space-y-32">
+      <div class="grid grid-cols-1">
+        <FeaturedCard
+          src={prr}
+          alt="pine river realty miami brokerage"
+          url="/portfolio/pine-river-realty"
+          client="Pine River Realty"
+          industry="Real Estate"
+          width={prr.width}
+          height={prr.height}
+          fit="cover"
+          imageClass="h-full w-full"
+        />
+      </div>
       <div class="grid grid-cols-1 md:grid-cols-12 gap-16">
         <div class="col-span-full md:col-span-7">
+          <PortfolioCard
+            src={hst}
+            alt="hunter sex therapy"
+            url="/portfolio/hunter-sex-therapy"
+            client="Hunter Sex Therapy"
+            industry="Sex Therapy"
+            width={hst.width}
+            height={hst.height}
+            fit="cover"
+            imageClass="h-full w-full"
+          />
+        </div>
+        <div class="col-span-full md:col-span-5">
           <PortfolioCard
             src={emy}
             alt="east meets young original peanut sauce"
             url="/portfolio/east-meets-young"
             client="East Meets Young"
-            industry="Condiment & Food"
+            industry="Food & Condiment"
             width={emy.width}
             height={emy.height}
             fit="cover"
@@ -63,37 +89,26 @@ const seoProps = {
         </div>
         <div class="col-span-full md:col-span-5">
           <PortfolioCard
-            src={aoa}
-            alt="art of anatomy fitness"
-            url="/portfolio/art-of-anatomy"
-            client="Art Of Anatomy"
+            src={bhf}
+            alt="brooke hampton fitness"
+            url="/portfolio/brooke-hampton-fitness"
+            client="Brooke Hampton Fitness"
             industry="Health & Fitness"
-            width={aoa.width}
-            height={aoa.height}
-            fit="cover"
-            imageClass="h-full w-full"
-          />
-        </div>
-        <div class="col-span-full md:col-span-5">
-          <PortfolioCard
-            src={pb}
-            alt="the plaza on brickell"
-            client="Pine River Realty"
-            industry="Real Estate - Case Study Coming Soon"
-            width={pb.width}
-            height={pb.height}
+            width={bhf.width}
+            height={bhf.height}
             fit="cover"
             imageClass="h-full w-full"
           />
         </div>
         <div class="col-span-full md:col-span-7">
           <PortfolioCard
-            src={bvdc}
-            alt="blue violet design co."
-            client="Blue Violet Design Co."
-            industry="Creative Arts - Case Study Coming Soon"
-            width={bvdc.width}
-            height={bvdc.height}
+            src={esh}
+            alt="esports healthcare"
+            url="/portfolio/esports-healthcare"
+            client="eSports Healthcare"
+            industry="Health & Gaming"
+            width={esh.width}
+            height={esh.height}
             fit="cover"
             imageClass="h-full w-full"
           />
@@ -106,7 +121,9 @@ const seoProps = {
           class="font-display text-fluid-8xl uppercase text-brand text-center tracking-tighter leading-none hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100"
         >
           Start a project
-          <span slot="sr" class="sr-only">start a project</span>
+          <span slot="sr" class="sr-only">
+            start a project
+          </span>
         </CopyTextAnimate>
       </div>
     </div>

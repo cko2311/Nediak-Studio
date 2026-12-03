@@ -18,6 +18,7 @@ export function getStaticPaths() {
 }
 
 const { caseStudy } = Astro.props;
+
 const pageCanonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
 const seoProps = {
   title: `Case Study | ${caseStudy.name}`, // Dynamic title
@@ -43,18 +44,19 @@ const seoProps = {
         <div>
           <H1Animate class="text-fluid-7xl">
             {caseStudy.name}
-            <span slot="sr" class="sr-only">{caseStudy.name}</span>
+            <span slot="sr" class="sr-only">
+              {caseStudy.name}
+            </span>
           </H1Animate>
         </div>
-
-        <div
-          class="border-b-neutral flex flex-col items-start justify-start gap-6 border-b pb-6 md:flex-row md:items-end md:justify-between"
-        >
+        <div class="border-b-neutral flex flex-col items-start justify-start gap-6 border-b pb-6 md:flex-row md:items-end md:justify-between">
           <div>
             <div>
               <HeroCopyAnimate class="text-fluid-lg">
                 {caseStudy.tagLine}
-                <span slot="sr" class="sr-only">{caseStudy.tagLine}</span>
+                <span slot="sr" class="sr-only">
+                  {caseStudy.tagLine}
+                </span>
               </HeroCopyAnimate>
             </div>
           </div>
@@ -67,8 +69,10 @@ const seoProps = {
               content="Live Site ↗"
               class="live-site text-copy text-fluid-lg hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100 font-medium"
             >
-              Live Site &#8594;
-              <span slot="sr" class="sr-only">Live Site ↗</span>
+              &#8627; Live Site
+              <span slot="sr" class="sr-only">
+                Live Site
+              </span>
             </HeroCopyAnimate>
           </div>
         </div>
@@ -76,169 +80,268 @@ const seoProps = {
           <div>
             <HeroCopyAnimate class="font-mono uppercase text-fluid-sm">
               {caseStudy.industry}
-              <span slot="sr" class="sr-only">{caseStudy.industry}</span>
+              <span slot="sr" class="sr-only">
+                {caseStudy.industry}
+              </span>
             </HeroCopyAnimate>
           </div>
           <div>
             <HeroCopyAnimate class="font-mono uppercase text-fluid-sm">
               {caseStudy.year}
-              <span slot="sr" class="sr-only">{caseStudy.year}</span>
+              <span slot="sr" class="sr-only">
+                {caseStudy.year}
+              </span>
             </HeroCopyAnimate>
           </div>
         </div>
         <div>
-          {
-            caseStudy.heroImg && (
-              <ImageReveal
-                src={caseStudy.heroImg}
-                alt={caseStudy.name}
-                width={caseStudy.heroImg.width}
-                height={caseStudy.heroImg.height}
-              />
-            )
-          }
+          {caseStudy.heroImg && (
+            <ImageReveal
+              src={caseStudy.heroImg}
+              alt={caseStudy.name}
+              width={caseStudy.heroImg.width}
+              height={caseStudy.heroImg.height}
+            />
+          )}
         </div>
       </div>
     </div>
-    <section class="py-fluid-3xl md:py-fluid-4xl">
-      <div class="px-fluid-md md:px-fluid-xl z-3 w-full">
-        <div class="mt-6 grid grid-cols-1 gap-fluid-2xl md:grid-cols-2">
-          <div class="flex flex-col">
-            <div>
-              <ScrollHtagAnimate class="font-sans">
-                Services
-                <span slot="sr" class="sr-only">Services</span>
-              </ScrollHtagAnimate>
-            </div>
-            <div>
-              <CopyTextAnimate>
-                {caseStudy.services}
-                <span slot="sr" class="sr-only">{caseStudy.services}</span>
-              </CopyTextAnimate>
-            </div>
-          </div>
-          <div class="flex flex-col">
-            <div>
-              <ScrollHtagAnimate class="font-sans">
-                Client
-                <span slot="sr" class="sr-only">Client</span>
-              </ScrollHtagAnimate>
-            </div>
-            <div>
-              <CopyTextAnimate>
-                {caseStudy.description}
-                <span slot="sr" class="sr-only">{caseStudy.description}</span>
-              </CopyTextAnimate>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section>
-      <Marquee
-        title={caseStudy.name}
-        color={caseStudy.color}
-        bgColor={caseStudy.bgColor}
-      />
-    </section>
-    <section>
-      <div
-        class="px-fluid-md md:px-fluid-xl z-3 w-full space-y-16 py-fluid-3xl md:py-fluid-4xl"
-      >
-        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-16">
-          <div class="my-auto">
-            <div>
-              <ScrollHtagAnimate class="font-sans">
-                Project Brief
-                <span slot="sr" class="sr-only">Project Brief</span>
-              </ScrollHtagAnimate>
-            </div>
-            <div>
-              <CopyTextAnimate>
-                {caseStudy.brief}
-                <span slot="sr" class="sr-only">{caseStudy.brief}</span>
-              </CopyTextAnimate>
-            </div>
-          </div>
-          <div>
-            <ImageReveal
-              src={caseStudy.briefImg}
-              alt={caseStudy.name}
-              width={caseStudy.briefImg?.width}
-              height={caseStudy.briefImg?.height}
-            />
-          </div>
-        </div>
-      </div>
-    </section>
-    <section>
-      <div
-        class="px-fluid-md md:px-fluid-xl z-3 w-full space-y-12 pb-fluid-3xl md:pb-fluid-4xl"
-      >
-        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-16">
-          <div class="my-auto">
-            <div>
-              <ScrollHtagAnimate class="font-sans">
-                The Problem
-                <span slot="sr" class="sr-only">The Problem</span>
-              </ScrollHtagAnimate>
-            </div>
-            <div>
-              <CopyTextAnimate>
-                {caseStudy.problem}
-                <span slot="sr" class="sr-only">{caseStudy.problem}</span>
-              </CopyTextAnimate>
-            </div>
-          </div>
+  </section>
 
+  <section class="py-fluid-3xl md:py-fluid-4xl">
+    <div class="px-fluid-md md:px-fluid-xl z-3 w-full">
+      <div class="mt-6 grid grid-cols-1 gap-fluid-2xl md:grid-cols-2">
+        <div class="flex flex-col">
           <div>
-            {
-              caseStudy.probImg && (
-                <ImageReveal
-                  src={caseStudy.probImg}
-                  alt={caseStudy.name}
-                  width={caseStudy.probImg.width}
-                  height={caseStudy.probImg.height}
-                />
-              )
-            }
+            <ScrollHtagAnimate class="font-sans">
+              Services
+              <span slot="sr" class="sr-only">
+                Services
+              </span>
+            </ScrollHtagAnimate>
+          </div>
+          <div>
+            <CopyTextAnimate>
+              {caseStudy.services}
+              <span slot="sr" class="sr-only">
+                {caseStudy.services}
+              </span>
+            </CopyTextAnimate>
+          </div>
+        </div>
+        <div class="flex flex-col">
+          <div>
+            <ScrollHtagAnimate class="font-sans">
+              Client
+              <span slot="sr" class="sr-only">
+                Client
+              </span>
+            </ScrollHtagAnimate>
+          </div>
+          <div>
+            <CopyTextAnimate>
+              {caseStudy.description}
+              <span slot="sr" class="sr-only">
+                {caseStudy.description}
+              </span>
+            </CopyTextAnimate>
           </div>
         </div>
       </div>
-    </section>
-    <section>
-      <div
-        class="px-fluid-md md:px-fluid-xl z-3 w-full space-y-12 pb-fluid-3xl md:pb-fluid-4xl"
-      >
-        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-16">
-          <div class="my-auto">
-            <div>
-              <ScrollHtagAnimate class="font-sans">
+    </div>
+  </section>
+  <section>
+    <Marquee
+      title={caseStudy.name}
+      color={caseStudy.color}
+      bgColor={caseStudy.bgColor}
+    />
+  </section>
+  <section>
+    <div class="px-fluid-md md:px-fluid-xl z-3 w-full space-y-16 py-fluid-3xl md:py-fluid-4xl">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-16">
+        <div class="my-auto">
+          <div>
+            <ScrollHtagAnimate class="font-sans">
+              Project Brief
+              <span slot="sr" class="sr-only">
+                Project Brief
+              </span>
+            </ScrollHtagAnimate>
+          </div>
+          <div>
+            <CopyTextAnimate>
+              {caseStudy.brief}
+              <span slot="sr" class="sr-only">
+                {caseStudy.brief}
+              </span>
+            </CopyTextAnimate>
+          </div>
+        </div>
+        <div>
+          <ImageReveal
+            src={caseStudy.briefImg}
+            alt={caseStudy.name}
+            width={caseStudy.briefImg?.width}
+            height={caseStudy.briefImg?.height}
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="px-fluid-md md:px-fluid-xl z-3 w-full space-y-12 pb-fluid-3xl md:pb-fluid-4xl">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-16">
+        <div class="my-auto">
+          <div>
+            <ScrollHtagAnimate class="font-sans">
+              The Problem
+              <span slot="sr" class="sr-only">
+                The Problem
+              </span>
+            </ScrollHtagAnimate>
+          </div>
+          <div>
+            <CopyTextAnimate>
+              {caseStudy.problem}
+              <span slot="sr" class="sr-only">
+                {caseStudy.problem}
+              </span>
+            </CopyTextAnimate>
+          </div>
+        </div>
+
+        <div>
+          {caseStudy.probImg && (
+            <ImageReveal
+              src={caseStudy.probImg}
+              alt={caseStudy.name}
+              width={caseStudy.probImg.width}
+              height={caseStudy.probImg.height}
+            />
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="px-fluid-md md:px-fluid-xl z-3 w-full space-y-12 pb-fluid-3xl md:pb-fluid-4xl">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-16">
+        <div class="my-auto">
+          <div>
+            <ScrollHtagAnimate class="font-sans">
+              The Results
+              <span slot="sr" class="sr-only">
                 The Results
-                <span slot="sr" class="sr-only">The Results</span>
-              </ScrollHtagAnimate>
-            </div>
+              </span>
+            </ScrollHtagAnimate>
+          </div>
+          <div>
             <div>
               <CopyTextAnimate>
                 {caseStudy.results}
-                <span slot="sr" class="sr-only">{caseStudy.results}</span>
+                <span slot="sr" class="sr-only">
+                  {caseStudy.results}
+                </span>
               </CopyTextAnimate>
             </div>
-          </div>
-          <div>
-            {
-              caseStudy.resultsImg && (
-                <ImageReveal
-                  src={caseStudy.resultsImg}
-                  alt={caseStudy.name}
-                  width={caseStudy.resultsImg.width}
-                  height={caseStudy.resultsImg.height}
-                />
-              )
-            }
+            <div>
+              {(caseStudy?.link1 ||
+                caseStudy?.link2 ||
+                caseStudy?.link3 ||
+                caseStudy?.link4) && (
+                <div class="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+                  {caseStudy?.link1?.href && (
+                    <CopyTextAnimate>
+                      <a
+                        href={caseStudy.link1.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group relative inline-flex items-baseline gap-1 font-medium hover:text-brand after:bg-brand after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-bottom-right after:scale-x-0 after:transition-transform after:duration-600 hover:after:origin-bottom-left hover:after:scale-x-100"
+                      >
+                        <span aria-hidden="true" class="inline-block">
+                          &#8627;
+                        </span>
+                        <span>{caseStudy.link1.label}</span>
+                      </a>
+                    </CopyTextAnimate>
+                  )}
+
+                  {caseStudy?.link2?.href && (
+                    <CopyTextAnimate>
+                      <a
+                        href={caseStudy.link2.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group relative inline-flex items-baseline gap-1 font-medium hover:text-brand after:bg-brand after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-bottom-right after:scale-x-0 after:transition-transform after:duration-600 hover:after:origin-bottom-left hover:after:scale-x-100"
+                      >
+                        <span aria-hidden="true" class="inline-block">
+                          &#8627;
+                        </span>
+                        <span>{caseStudy.link2.label}</span>
+                      </a>
+                    </CopyTextAnimate>
+                  )}
+
+                  {caseStudy?.link3?.href && (
+                    <CopyTextAnimate>
+                      <a
+                        href={caseStudy.link3.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group relative inline-flex items-baseline gap-1 font-medium hover:text-brand after:bg-brand after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-bottom-right after:scale-x-0 after:transition-transform after:duration-600 hover:after:origin-bottom-left hover:after:scale-x-100"
+                      >
+                        <span aria-hidden="true" class="inline-block">
+                          &#8627;
+                        </span>
+                        <span>{caseStudy.link3.label}</span>
+                      </a>
+                    </CopyTextAnimate>
+                  )}
+
+                  {caseStudy?.link4?.href && (
+                    <CopyTextAnimate>
+                      <a
+                        href={caseStudy.link4.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="group relative inline-flex items-baseline gap-1 font-medium hover:text-brand after:bg-brand after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:origin-bottom-right after:scale-x-0 after:transition-transform after:duration-600 hover:after:origin-bottom-left hover:after:scale-x-100"
+                      >
+                        <span aria-hidden="true" class="inline-block">
+                          &#8627;
+                        </span>
+                        <span>{caseStudy.link4.label}</span>
+                      </a>
+                    </CopyTextAnimate>
+                  )}
+                </div>
+              )}
+            </div>
           </div>
         </div>
+        <div>
+          {caseStudy.resultsImg && (
+            <ImageReveal
+              src={caseStudy.resultsImg}
+              alt={caseStudy.name}
+              width={caseStudy.resultsImg.width}
+              height={caseStudy.resultsImg.height}
+            />
+          )}
+        </div>
       </div>
-    </section>
+    </div>
+    <div class="w-fit mx-auto pb-fluid-3xl md:pb-fluid-4xl">
+      <CopyTextAnimate
+        as="a"
+        href="/portfolio"
+        class="font-display text-fluid-8xl uppercase text-brand text-center tracking-tighter leading-none hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100"
+      >
+        &#8592; Back To All Projects
+        <span slot="sr" class="sr-only">
+          back to all projects
+        </span>
+      </CopyTextAnimate>
+    </div>
   </section>
 </Layout>
