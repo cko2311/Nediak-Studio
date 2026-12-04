@@ -31,7 +31,7 @@ export const caseStudies = [
     seoDescription:
       "Nediak Studio | Case Study | Pine River Realty is a Coral Gables Estate team that patiently listens to their client's needs and provides excellent customer service. Work with the team now!",
     description:
-      "Pine River Realty provides only the top-level quality of service for our clients. With many years of experience in the real estate industry, they know what it takes to get the best deals for their buyers and sellers. They understand that buying or selling a home can be a long and stressful process but with their expertise, they ensure you that you are in great hands.",
+      "Pine River Realty provides only the top-level quality of service for their clients. With many years of experience in the South Florida real estate industry, they know what it takes to get the best deals for their buyers and sellers. They understand that buying or selling a home can be a long and stressful process but with their expertise, they ensure you that you are in great hands.",
     url: "https://www.pineriverrealty.com",
     industry: "Real Estate",
     year: 2026,
