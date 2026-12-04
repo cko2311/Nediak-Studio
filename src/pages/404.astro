@@ -5,36 +5,40 @@ import CopyTextAnimate from "@/components/CopyTextAnimate.astro";
 import HeroCopyAnimate from "@/components/HeroCopyAnimate.astro";
 import ScrollHtagAnimate from "@/components/ScrollHtagAnimate.astro";
 
-
 const pageCanonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
 const seoProps = {
   title: "404 Page Not Found | Nediak Studio",
   description: "404 page not found.",
-  canonical: pageCanonicalUrl,
+  canonical: pageCanonicalUrl
 };
 ---
 
 <Layout seo={seoProps}>
   <section class="w-full h-svh">
-    <div
-      class="px-fluid-md md:px-fluid-xl z-3 flex h-screen w-full flex-col items-center justify-center space-y-10"
-    >
-     <div class="mx-auto w-fit">
-        <CopyTextAnimate as="a" href="/" class="text-dark font-medium text-fluid-xl hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100">
-            &#8592; Back To Home
+    <div class="content-wrapper z-3 flex h-screen w-full flex-col items-center justify-center space-y-10">
+      <div class="mx-auto w-fit">
+        <CopyTextAnimate
+          as="a"
+          href="/"
+          class="text-dark font-medium text-fluid-xl hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100"
+        >
+          &#8592; Back To Home
         </CopyTextAnimate>
       </div>
-      <H1Animate class="text-fluid-7xl uppercase"
-        >404 - Error... <span slot="sr" class="sr-only">404 - Error...</span
-        ></H1Animate
-      >
+      <H1Animate class="text-fluid-7xl uppercase">
+        404 - Error...{" "}
+        <span slot="sr" class="sr-only">
+          404 - Error...
+        </span>
+      </H1Animate>
       <HeroCopyAnimate class="text-fluid-2xl overflow-hidden text-center">
-        This is embarassing...<br />the page you are looking for does not exist
+        This is embarassing...
+        <br />
+        the page you are looking for does not exist
         <span slot="sr" class="sr-only">
           This is embarassing...the page you are looking for does not exist
         </span>
       </HeroCopyAnimate>
-     
     </div>
   </section>
 </Layout>

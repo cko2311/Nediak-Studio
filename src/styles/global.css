@@ -150,6 +150,10 @@
     @apply leading-[1.8] text-fluid-lg text-pretty;
   }
 
+  .content-wrapper {
+    @apply px-fluid-md;
+  }
+
   .services {
     @apply text-fluid-2xl text-light font-sans font-extrabold leading-[1.125] tracking-tighter;
   }
