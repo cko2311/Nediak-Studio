@@ -31,7 +31,7 @@ export const caseStudies = [
     seoDescription:
       "Nediak Studio | Case Study | Pine River Realty is a Coral Gables Estate team that patiently listens to their client's needs and provides excellent customer service. Work with the team now!",
     description:
-      "Pine River Realty provides only the top-level quality of service for their clients. With many years of experience in the South Florida real estate industry, they know what it takes to get the best deals for their buyers and sellers. They understand that buying or selling a home can be a long and stressful process but with their expertise, they ensure you that you are in great hands.",
+      "Pine River Realty is real estate brokerage based in Miami, Florida. They are smart and ambitious, making sure they give their buyers and sellers the white-glove experience when it comes to real estate transactions.",
     url: "https://www.pineriverrealty.com",
     industry: "Real Estate",
     year: 2026,
@@ -39,7 +39,7 @@ export const caseStudies = [
     bgColor: "#081e1b",
     services: "Design, Development, SEO, Google Ads",
     brief:
-      "Pine River Realty is real estate brokerage based in Miami, Florida. They are smart and ambitious, making sure they give their buyers and sellers the white-glove experience when it comes to real estate transactions.",
+      "Pine River Realty provides only the top-level quality of service for their clients. With many years of experience in the South Florida real estate industry, they know what it takes to get the best deals for their buyers and sellers. They wanted to increase lead generation and revenue for the brokerage.",
     problem:
       "They were looking for a way to generate more leads in the crowded and ultra competitive South Florida real estate market. They had the vision, but needed an experienced partner to help execute that vision.",
     results:
