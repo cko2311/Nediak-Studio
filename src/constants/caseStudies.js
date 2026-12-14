@@ -62,6 +62,31 @@ export const caseStudies = [
     }
   },
   {
+    slug: "brooke-hampton-fitness",
+    name: "Brooke Hampton Fitness",
+    tagLine: "Get Into Your Best Shape",
+    heroImg: bhfImg1,
+    briefImg: bhfImg2,
+    probImg: bhfImg3,
+    resultsImg: bhfImg4,
+    seoDescription:
+      "Nediak Studio | Case Study | Brooke Hampton Fitness is an online fitness trainer that helps people meet their fitness and nutrition goals. Schedule a free consultation today!",
+    description:
+      "Brooke Hampton is a Florida-based online personal trainer, fitness coach, and content creator. She is a former NCAA Division I basketball player, she focuses on sustainable strength training, fat loss, mobility, and nutrition coaching.",
+    url: "https://www.brookehamptonfitness.com",
+    industry: "Health & Fitness",
+    year: 2026,
+    color: "#00ec7d",
+    bgColor: "#016591",
+    services: "Design, Development, SEO",
+    brief:
+      "Brooke Hampton was looking for a website that she could market her fitness services to clients around the world. She only had her social media at the time, but knew she needed a website in order to scale her business. ",
+    problem:
+      "She could only market so much through social media channels, and wasn't really able to spread her message and her services that she offered. She understood a website presence would be able to bridge that gap.",
+    results:
+      "Brooke has been able to increase her leads 20X with the website in place. From, strength training, to online coaching, to nutrition plans, shes been able to successfully scale her business not only across the country, but also into international clients."
+  },
+  {
     slug: "hunter-sex-therapy",
     name: "Hunter Sex Therapy",
     tagLine:
@@ -112,31 +137,7 @@ export const caseStudies = [
     results:
       "East Meets Young were able to lay their vision out through our design and development. We created them a coming soon landing page to showcase their great products. We are still currently working on the full E-Commerce platform, but they hope to become a staple in all households."
   },
-  {
-    slug: "brooke-hampton-fitness",
-    name: "Brooke Hampton Fitness",
-    tagLine: "Get Into Your Best Shape",
-    heroImg: bhfImg1,
-    briefImg: bhfImg2,
-    probImg: bhfImg3,
-    resultsImg: bhfImg4,
-    seoDescription:
-      "Nediak Studio | Case Study | Brooke Hampton Fitness is an online fitness trainer that helps people meet their fitness and nutrition goals. Schedule a free consultation today!",
-    description:
-      "Brooke Hampton is a Florida-based online personal trainer, fitness coach, and content creator. She is a former NCAA Division I basketball player, she focuses on sustainable strength training, fat loss, mobility, and nutrition coaching.",
-    url: "https://www.brookehamptonfitness.com",
-    industry: "Health & Fitness",
-    year: 2025,
-    color: "#00ec7d",
-    bgColor: "#016591",
-    services: "Design, Development, SEO",
-    brief:
-      "Brooke Hampton was looking for a website that she could market her fitness services to clients around the world. She only had her social media at the time, but knew she needed a website in order to scale her business. ",
-    problem:
-      "She could only market so much through social media channels, and wasn't really able to spread her message and her services that she offered. She understood a website presence would be able to bridge that gap.",
-    results:
-      "Brooke has been able to increase her leads 20X with the website in place. From, strength training, to online coaching, to nutrition plans, shes been able to successfully scale her business not only across the country, but also into international clients."
-  },
+
   {
     slug: "esports-healthcare",
     name: "eSports Healthcare",

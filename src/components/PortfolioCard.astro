@@ -52,15 +52,17 @@ const {
     <div>
       <ScrollHtagAnimate level="3" class="text-fluid-2xl font-bold">
         {client}
-        <span slot="sr" class="sr-only">{client}</span>
+        <span slot="sr" class="sr-only">
+          {client}
+        </span>
       </ScrollHtagAnimate>
     </div>
     <div class="w-fit">
-      <CopyTextAnimate
-        class="w-fit font-mono text-fluid-xs uppercase font-medium"
-      >
+      <CopyTextAnimate class="w-fit font-mono text-fluid-xs uppercase font-medium">
         {industry}
-        <span slot="sr" class="sr-only">{industry}</span>
+        <span slot="sr" class="sr-only">
+          {industry}
+        </span>
       </CopyTextAnimate>
     </div>
   </div>
