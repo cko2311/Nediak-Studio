@@ -15,9 +15,7 @@ const socialLinks = [
 ];
 ---
 
-<header
-  class="fixed top-0 left-0 w-full py-fluid-sm px-fluid-md flex justify-between items-center text-light z-9999"
->
+<header class="fixed top-0 left-0 w-full py-fluid-sm px-fluid-md flex justify-between items-center text-light z-9999">
   <div class="z-99999">
     <a
       href="/"
@@ -30,19 +28,17 @@ const socialLinks = [
   </div>
 
   <nav class="hidden md:block">
-    <ul class="flex flex-row md:items-center space-x-8 font-medium">
-      {
-        menuLinks.map((link) => (
-          <li class={link.mobileOnly ? "md:hidden" : ""}>
-            <a
-              href={link.path}
-              class="text-dark hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100"
-            >
-              {link.label}
-            </a>
-          </li>
-        ))
-      }
+    <ul class="flex flex-row md:items-center space-x-8 font-semibold">
+      {menuLinks.map((link) => (
+        <li class={link.mobileOnly ? "md:hidden" : ""}>
+          <a
+            href={link.path}
+            class="text-dark hover:text-brand after:bg-brand relative inline-block w-fit transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-[calc(100%-1px)] after:origin-right after:scale-x-0 after:transition-transform after:duration-400 after:ease-in after:content-[''] hover:after:origin-left hover:after:scale-x-100"
+          >
+            {link.label}
+          </a>
+        </li>
+      ))}
       <div>
         <LinkButton text="Start A Project" url="/contact" />
       </div>
@@ -54,9 +50,9 @@ const socialLinks = [
     class="md:hidden relative h-8 w-24 overflow-hidden flex items-center justify-end focus:outline-none"
     aria-expanded="false"
   >
-    <span id="menu-open" class="absolute right-0 font-medium text-dark"
-      >Menu</span
-    >
+    <span id="menu-open" class="absolute right-0 font-medium text-dark">
+      Menu
+    </span>
     <span
       id="menu-close"
       class="absolute right-0 font-semibold opacity-0 translate-y-full"
@@ -71,27 +67,23 @@ const socialLinks = [
   class="invisible fixed inset-0 z-90 bg-dark flex flex-col justify-around p-fluid-md pointer-events-none md:hidden"
 >
   <div class="flex flex-col space-y-4 my-auto">
-    {
-      menuLinks.map((link) => (
-        <a
-          href={link.path}
-          class="menu-link text-light font-bold text-6xl w-fit hover:text-brand transition-colors"
-        >
-          {link.label}
-        </a>
-      ))
-    }
+    {menuLinks.map((link) => (
+      <a
+        href={link.path}
+        class="menu-link text-light font-bold text-6xl w-fit hover:text-brand transition-colors"
+      >
+        {link.label}
+      </a>
+    ))}
   </div>
 
   <div class="flex flex-col text-sm uppercase text-neutral space-y-4 mt-auto">
     <div class="flex flex-col">
-      {
-        socialLinks.map((social) => (
-          <a href={social.path} target="_blank" class="hover:text-gray-400">
-            {social.label}
-          </a>
-        ))
-      }
+      {socialLinks.map((social) => (
+        <a href={social.path} target="_blank" class="hover:text-gray-400">
+          {social.label}
+        </a>
+      ))}
     </div>
 
     <div class="flex flex-col text-sm uppercase">
