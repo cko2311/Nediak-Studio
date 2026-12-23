@@ -42,8 +42,9 @@
 
 @theme inline {
   --font-display: var(--font-animo);
-  --font-sans: var(--font-geist);
-  --font-mono: var(--font-geistMono);
+  --font-sans: var(--font-ppnmMedium);
+  --font-mono: var(--font-ppnmMono);
+  --font-nmb: var(--font-ppnmBold);
 }
 
 @layer base {
@@ -59,7 +60,7 @@
     height: auto;
     overflow-x: hidden;
     color: var(--color-copy);
-    font-family: var(--font-geist);
+    font-family: var(--font-sans);
     font-weight: 500;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -140,11 +141,11 @@
   }
 
   h2 {
-    @apply leading-none font-sans text-fluid-6xl font-bold tracking-tight text-dark;
+    @apply leading-none font-nmb text-fluid-6xl tracking-tight text-dark;
   }
 
   h3 {
-    @apply leading-none font-sans font-bold text-dark tracking-tight;
+    @apply leading-none font-nmb text-dark tracking-tight;
   }
   p {
     @apply leading-[1.8] text-fluid-lg text-pretty;
@@ -155,7 +156,7 @@
   }
 
   .services {
-    @apply text-fluid-2xl text-light font-sans font-extrabold leading-[1.125] tracking-tighter;
+    @apply text-fluid-2xl text-light font-sans font-extrabold leading-[1.125] tracking-tight;
   }
   .p-large {
     @apply leading-tight font-medium;

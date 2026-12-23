@@ -28,7 +28,7 @@ const socialLinks = [
   </div>
 
   <nav class="hidden md:block">
-    <ul class="flex flex-row md:items-center space-x-8 font-semibold">
+    <ul class="flex flex-row md:items-center space-x-8 font-sans">
       {menuLinks.map((link) => (
         <li class={link.mobileOnly ? "md:hidden" : ""}>
           <a
@@ -50,12 +50,12 @@ const socialLinks = [
     class="md:hidden relative h-8 w-24 overflow-hidden flex items-center justify-end focus:outline-none"
     aria-expanded="false"
   >
-    <span id="menu-open" class="absolute right-0 font-medium text-dark">
+    <span id="menu-open" class="absolute right-0 font-sans text-dark">
       Menu
     </span>
     <span
       id="menu-close"
-      class="absolute right-0 font-semibold opacity-0 translate-y-full"
+      class="absolute right-0 font-sans opacity-0 translate-y-full"
     >
       Close
     </span>
@@ -70,7 +70,7 @@ const socialLinks = [
     {menuLinks.map((link) => (
       <a
         href={link.path}
-        class="menu-link text-light font-bold text-6xl w-fit hover:text-brand transition-colors"
+        class="menu-link text-light font-nmb text-6xl w-fit hover:text-brand transition-colors"
       >
         {link.label}
       </a>

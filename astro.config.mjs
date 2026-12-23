@@ -34,13 +34,13 @@ export default defineConfig({
 
     {
       provider: fontProviders.local(),
-      name: "Geist",
-      cssVariable: "--font-geist",
+      name: "PP Neue Montreal",
+      cssVariable: "--font-ppnmBold",
       options: {
         variants: [
           {
-            src: ["./src/assets/fonts/geist[wght].woff2"],
-            weight: "100 900",
+            src: ["./src/assets/fonts/PPNeueMontreal-Bold.woff2"],
+            weight: "700",
             style: "normal",
             display: "swap"
           }
@@ -50,12 +50,27 @@ export default defineConfig({
 
     {
       provider: fontProviders.local(),
-      name: "Geist Mono",
-      cssVariable: "--font-geistMono",
+      name: "PP Neue Montreal Medium",
+      cssVariable: "--font-ppnmMedium",
       options: {
         variants: [
           {
-            src: ["./src/assets/fonts/GeistMono[wght].woff2"],
+            src: ["./src/assets/fonts/PPNeueMontreal-Medium.woff2"],
+            weight: "500",
+            style: "normal",
+            display: "swap"
+          }
+        ]
+      }
+    },
+    {
+      provider: fontProviders.local(),
+      name: "PP Neue Montreal Mono",
+      cssVariable: "--font-ppnmMono",
+      options: {
+        variants: [
+          {
+            src: ["./src/assets/fonts/PPNeueMontrealMono-Medium.woff2"],
             weight: "500",
             style: "normal",
             display: "swap"
