@@ -141,11 +141,11 @@
   }
 
   h2 {
-    @apply leading-none font-nmb text-fluid-6xl tracking-tight text-dark;
+    @apply leading-[1.1] font-nmb text-fluid-6xl tracking-tight text-dark;
   }
 
   h3 {
-    @apply leading-none font-nmb text-dark tracking-tight;
+    @apply leading-[1.1] font-nmb text-dark tracking-tight;
   }
   p {
     @apply leading-[1.8] text-fluid-lg text-pretty;
