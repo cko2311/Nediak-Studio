@@ -34,7 +34,7 @@ export default defineConfig({
 
     {
       provider: fontProviders.local(),
-      name: "PP Neue Montreal",
+      name: "PP Neue Montreal Bold",
       cssVariable: "--font-ppnmBold",
       options: {
         variants: [
